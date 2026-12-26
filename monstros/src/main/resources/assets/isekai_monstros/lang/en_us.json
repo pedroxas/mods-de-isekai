@@ -1,0 +1,21 @@
+{
+ "entity.isekai_monstros.goblin": "Shadow Goblin",
+ "item.isekai_monstros.goblin_egg": "Shadow Goblin Egg",
+ "entity.isekai_monstros.arcane_slime": "Arcane Slime",
+ "item.isekai_monstros.arcane_slime_egg": "Arcane Slime Egg",
+ "entity.isekai_monstros.hell_wolf": "Hell Wolf",
+ "item.isekai_monstros.hell_wolf_egg": "Hell Wolf Egg",
+ "entity.isekai_monstros.crystal_spider": "Crystal Spider",
+ "item.isekai_monstros.crystal_spider_egg": "Crystal Spider Egg",
+ "entity.isekai_monstros.wraith": "Abyss Wraith",
+ "item.isekai_monstros.wraith_egg": "Abyss Wraith Egg",
+ "entity.isekai_monstros.dark_mage": "Dark Mage",
+ "item.isekai_monstros.dark_mage_egg": "Dark Mage Egg",
+ "entity.isekai_monstros.cursed_knight": "Cursed Knight",
+ "item.isekai_monstros.cursed_knight_egg": "Cursed Knight Egg",
+ "entity.isekai_monstros.crystal_golem": "Crystal Golem",
+ "item.isekai_monstros.crystal_golem_egg": "Crystal Golem Egg",
+ "entity.isekai_monstros.demon_lord": "Demon Lord",
+ "item.isekai_monstros.demon_lord_egg": "Demon Lord Egg",
+ "itemGroup.isekai_monstros": "Isekai Monstros"
+}

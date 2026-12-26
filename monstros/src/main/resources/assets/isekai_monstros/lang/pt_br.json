@@ -1,0 +1,21 @@
+{
+ "entity.isekai_monstros.goblin": "Goblin das Sombras",
+ "item.isekai_monstros.goblin_egg": "Ovo de Goblin das Sombras",
+ "entity.isekai_monstros.arcane_slime": "Slime Arcano",
+ "item.isekai_monstros.arcane_slime_egg": "Ovo de Slime Arcano",
+ "entity.isekai_monstros.hell_wolf": "Lobo Infernal",
+ "item.isekai_monstros.hell_wolf_egg": "Ovo de Lobo Infernal",
+ "entity.isekai_monstros.crystal_spider": "Aranha de Cristal",
+ "item.isekai_monstros.crystal_spider_egg": "Ovo de Aranha de Cristal",
+ "entity.isekai_monstros.wraith": "Espectro Abissal",
+ "item.isekai_monstros.wraith_egg": "Ovo de Espectro Abissal",
+ "entity.isekai_monstros.dark_mage": "Mago Sombrio",
+ "item.isekai_monstros.dark_mage_egg": "Ovo de Mago Sombrio",
+ "entity.isekai_monstros.cursed_knight": "Cavaleiro Amaldiçoado",
+ "item.isekai_monstros.cursed_knight_egg": "Ovo de Cavaleiro Amaldiçoado",
+ "entity.isekai_monstros.crystal_golem": "Golem de Cristal",
+ "item.isekai_monstros.crystal_golem_egg": "Ovo de Golem de Cristal",
+ "entity.isekai_monstros.demon_lord": "Lorde Demônio",
+ "item.isekai_monstros.demon_lord_egg": "Ovo de Lorde Demônio",
+ "itemGroup.isekai_monstros": "Isekai Monstros"
+}

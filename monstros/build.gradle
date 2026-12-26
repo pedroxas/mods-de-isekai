@@ -1,0 +1,1 @@
+dependencies { implementation fg.deobf('curse.maven:geckolib-388172:8285794') }
