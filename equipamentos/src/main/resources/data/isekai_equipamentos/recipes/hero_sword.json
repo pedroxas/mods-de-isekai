@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " K ",
+  "CWC",
+  " K "
+ ],
+ "key": {
+  "K": {
+   "item": "isekai_equipamentos:demon_core"
+  },
+  "C": {
+   "item": "isekai_equipamentos:mana_crystal"
+  },
+  "W": {
+   "item": "isekai_equipamentos:mana_blade"
+  }
+ },
+ "result": {
+  "item": "isekai_equipamentos:hero_sword"
+ }
+}

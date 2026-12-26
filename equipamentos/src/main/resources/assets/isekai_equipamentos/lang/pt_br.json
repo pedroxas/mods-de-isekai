@@ -1,0 +1,16 @@
+{
+ "block.isekai_equipamentos.mithril_ore": "Minério de Mithril",
+ "block.isekai_equipamentos.mana_ore": "Minério de Mana",
+ "item.isekai_equipamentos.mithril_ingot": "Lingote de Mithril",
+ "item.isekai_equipamentos.mana_crystal": "Cristal de Mana",
+ "item.isekai_equipamentos.demon_core": "Núcleo Demoníaco",
+ "item.isekai_equipamentos.mithril_sword": "Espada de Mithril",
+ "item.isekai_equipamentos.mana_blade": "Lâmina de Mana",
+ "item.isekai_equipamentos.hero_sword": "Espada do Herói",
+ "item.isekai_equipamentos.mithril_pickaxe": "Picareta de Mithril",
+ "item.isekai_equipamentos.mithril_helmet": "Elmo de Mithril",
+ "item.isekai_equipamentos.mithril_chestplate": "Peitoral de Mithril",
+ "item.isekai_equipamentos.mithril_leggings": "Calças de Mithril",
+ "item.isekai_equipamentos.mithril_boots": "Botas de Mithril",
+ "itemGroup.isekai_equipamentos": "Isekai Equipamentos"
+}

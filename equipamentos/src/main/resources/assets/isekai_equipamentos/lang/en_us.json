@@ -1,0 +1,16 @@
+{
+ "block.isekai_equipamentos.mithril_ore": "Mithril Ore",
+ "block.isekai_equipamentos.mana_ore": "Mana Ore",
+ "item.isekai_equipamentos.mithril_ingot": "Mithril Ingot",
+ "item.isekai_equipamentos.mana_crystal": "Mana Crystal",
+ "item.isekai_equipamentos.demon_core": "Demon Core",
+ "item.isekai_equipamentos.mithril_sword": "Mithril Sword",
+ "item.isekai_equipamentos.mana_blade": "Mana Blade",
+ "item.isekai_equipamentos.hero_sword": "Hero Sword",
+ "item.isekai_equipamentos.mithril_pickaxe": "Mithril Pickaxe",
+ "item.isekai_equipamentos.mithril_helmet": "Mithril Helmet",
+ "item.isekai_equipamentos.mithril_chestplate": "Mithril Chestplate",
+ "item.isekai_equipamentos.mithril_leggings": "Mithril Leggings",
+ "item.isekai_equipamentos.mithril_boots": "Mithril Boots",
+ "itemGroup.isekai_equipamentos": "Isekai Equipamentos"
+}
